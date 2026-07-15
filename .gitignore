@@ -1,0 +1,89 @@
+# --------------------------------------------------
+# CMake-Buildverzeichnisse
+# --------------------------------------------------
+build/
+build-*/
+out/
+cmake-build-*/
+
+# CMake-generierte Dateien
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+Testing/
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# --------------------------------------------------
+# Kompilierte C-Dateien und Programme
+# --------------------------------------------------
+*.o
+*.obj
+*.d
+
+*.exe
+*.dll
+*.a
+*.lib
+
+*.pdb
+*.ilk
+
+# --------------------------------------------------
+# Fault-Campaign-Ausgaben
+# --------------------------------------------------
+fault_campaign*.csv
+double_fault_campaign*.csv
+
+# Generierte Analyseergebnisse
+**/results/
+analysis/results/*.png
+*.csv
+
+# Protokolldateien
+*.log
+
+# --------------------------------------------------
+# Python
+# --------------------------------------------------
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+.env
+
+.pytest_cache/
+.mypy_cache/
+
+# --------------------------------------------------
+# Entwicklungsumgebungen
+# --------------------------------------------------
+.idea/
+.vscode/
+
+# CLion
+cmake-build-debug/
+cmake-build-release/
+cmake-build-relwithdebinfo/
+cmake-build-minsizerel/
+
+# --------------------------------------------------
+# Betriebssystemdateien
+# --------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporäre Dateien
+*.tmp
+*.temp
+*~
